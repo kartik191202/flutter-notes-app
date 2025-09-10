@@ -1,6 +1,6 @@
 # mefn_note_app
 
-A new Flutter NoteApp project , for Resume
+A new Flutter NoteApp project using flutter and node js.
 
 ## Getting Started
 
